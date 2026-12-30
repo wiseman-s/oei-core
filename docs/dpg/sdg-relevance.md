@@ -8,6 +8,6 @@ This supports SDG 7 by making energy data easier to combine, check for completen
 ## Intended use cases
 These are intended uses, not reports of existing deployments.
 
-- [Kenyan use case: who uses it, which dataset, what decision it informs]
+- Combining Kenyan power generation records (for example geothermal and wind plants) that use different column names and units, as shown with the sample files in `examples/`.
 - Preparing validated inputs for energy system models.
 - Tracing published results back to source data.
