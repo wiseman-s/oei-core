@@ -6,7 +6,7 @@ services:
     image: oei-core:local
     container_name: oei-core
     ports:
-      - "8000:8000"
+      - "127.0.0.1:8000:8000"
     volumes:
       - ./examples:/app/examples:ro
       - ./exports:/app/exports
